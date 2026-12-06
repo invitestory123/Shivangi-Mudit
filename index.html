@@ -1,0 +1,450 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Dr. Shivangi &amp; Dr. Mudit — Engagement Invitation · Sunehri</title>
+    <meta
+      name="description"
+      content="Together with their families, Dr. Shivangi Singhal and Dr. Mudit Agarwal warmly invite you to their Engagement Ceremony on Monday, December 14, 2026 from 5:00 PM onwards."
+    />
+
+    <meta property="og:title" content="Dr. Shivangi &amp; Dr. Mudit — Engagement Invitation" />
+    <meta
+      property="og:description"
+      content="Together with their families, Dr. Shivangi Singhal and Dr. Mudit Agarwal warmly invite you to their Engagement Ceremony on Monday, December 14, 2026 from 5:00 PM onwards."
+    />
+    <meta property="og:type" content="website" />
+
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%235A4035'/%3E%3Ctext x='32' y='42' font-size='30' text-anchor='middle' fill='%23D4A853' font-family='serif'%3E%E2%9C%A6%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css?v=2" />
+    <link rel="stylesheet" href="assets/css/v2.css?v=2" />
+    <link rel="stylesheet" href="assets/css/v3-motion.css?v=3.3" />
+    <link rel="stylesheet" href="assets/css/v4-polish.css?v=4.2" />
+    <link rel="stylesheet" href="assets/css/v5-playback.css?v=5" />
+    <link rel="stylesheet" href="assets/css/engagement.css?v=1" />
+
+    
+    <script src="assets/js/config.js?v=engagement-1" defer></script>
+    <script src="assets/js/app.js" defer></script>
+    <script src="assets/js/v3-motion.js?v=3" defer></script>
+    <script src="assets/js/engagement.js?v=1" defer></script>
+    <script src="assets/js/v5-playback.js?v=5.2" defer></script>
+    <script src="assets/js/v4-gallery.js?v=4.1" defer></script>
+  <style>/* former Arabic text slots now hold English */.bismillah,.dua,.rs-dua,.rs-arabic,[lang="ar"],[dir="rtl"]{direction:ltr!important;unicode-bidi:normal!important}</style>
+  <meta name="invitation-design" content="Sunehri" />
+  <link rel="stylesheet" href="../collection-branding.css?v=1" />
+</head>
+
+  <body class="intro-locked">
+    <main id="invitation">
+      <audio id="backgroundMusic" loop preload="none"></audio>
+
+      <button
+        id="musicToggle"
+        class="music-toggle"
+        type="button"
+        aria-label="Play background music"
+      >
+        <span class="music-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span id="musicLabel">Music</span>
+      </button>
+
+      
+      <section
+        id="hero"
+        class="hero is-closed"
+        role="button"
+        tabindex="0"
+        aria-label="Tap to open the engagement invitation"
+      >
+        <video id="introVideo" class="hero-video" muted playsinline preload="auto">
+          <source id="introVideoSource" type="video/mp4" />
+        </video>
+
+        <div class="hero-veil"></div>
+
+        <div id="openingMark" class="opening-mark">
+          <span class="opening-label"></span>
+          <span class="opening-ripple"></span>
+        </div>
+        <div class="v3-opening-cue" aria-hidden="true">
+          <span class="v3-opening-play"></span>
+          <span>Tap to open</span>
+        </div>
+
+        <div class="hero-content">
+
+          <div class="hero-divider"><span>✦</span></div>
+          <p class="hero-welcome" data-bind="copy.welcomeLine"></p>
+
+          <div class="couple-names">
+            <div>
+              <span class="couple-prefix" data-bind="couple.bride.title"></span>
+              <h1 id="brideName"></h1>
+              <p class="couple-credentials" data-bind="couple.bride.credentials"></p>
+              <p data-bind="couple.bride.relation"></p>
+              <small data-bind="couple.bride.parents"></small>
+            </div>
+
+            <span class="name-ampersand">&amp;</span>
+
+            <div>
+              <span class="couple-prefix" data-bind="couple.groom.title"></span>
+              <h1 id="groomName"></h1>
+              <p class="couple-credentials" data-bind="couple.groom.credentials"></p>
+              <p data-bind="couple.groom.relation"></p>
+              <small data-bind="couple.groom.parents"></small>
+            </div>
+          </div>
+
+          <p class="hero-invitation" data-bind="copy.invitation"></p>
+          <p class="hero-closing" data-bind="copy.heroClosing"></p>
+
+          <a class="scroll-cue" href="#welcome">
+            <span>Scroll</span>
+            <i aria-hidden="true"></i>
+          </a>
+        </div>
+      </section>
+
+      <div class="floral-divider" aria-hidden="true">
+        <img src="assets/images/floral-divider-v2.webp" alt="" />
+      </div>
+
+      
+      <section id="welcome" class="welcome-section section-pad">
+        <div class="section-shell welcome-shell">
+          <div class="welcome-copy reveal">
+            <h2 data-bind="copy.welcomeTitle"></h2>
+            <p data-bind="copy.welcomeBody"></p>
+            <div id="welcomeSignature" class="signature"></div>
+          </div>
+        </div>
+      </section>
+
+      <div class="floral-divider" aria-hidden="true">
+        <img src="assets/images/floral-divider-v2.webp" alt="" />
+      </div>
+
+      <section id="families" class="families-section section-pad" aria-label="Our families">
+        <div class="section-shell">
+          <header class="section-heading reveal">
+            <span class="eyebrow">With love &amp; blessings</span>
+            <h2>Our Families</h2>
+            <span class="ornament" aria-hidden="true"><i></i></span>
+          </header>
+
+          <div id="familiesGrid" class="families-grid reveal"></div>
+        </div>
+      </section>
+
+      <div class="floral-divider" aria-hidden="true">
+        <img src="assets/images/floral-divider-v2.webp" alt="" />
+      </div>
+
+      
+      <section id="date" class="scratch-section section-pad">
+        <div class="section-shell">
+          <header class="section-heading reveal">
+            <span class="eyebrow">A date to hold close</span>
+            <h2 id="scratchHeading">Scratch to Reveal</h2>
+            <span class="ornament" aria-hidden="true"><i></i></span>
+          </header>
+
+          <div class="scratch-frame-shell reveal">
+            <img
+              src="assets/images/scratch-frame-v2.webp"
+              alt=""
+              class="scratch-frame-overlay"
+              aria-hidden="true"
+            />
+
+            <div id="scratchCard" class="scratch-wrap">
+              <div class="date-reveal" aria-live="polite">
+                <span class="date-kicker">You're Invited!</span>
+                <strong class="date-main" data-bind="wedding.date"></strong>
+                <div class="date-day">
+                  <span data-bind="wedding.day"></span>
+                  <a aria-hidden="true">⬩</a>
+                  <span data-bind="wedding.time"></span>
+                </div>
+              </div>
+
+              <canvas
+                id="scratchCanvas"
+                class="scratch-canvas"
+                role="button"
+                tabindex="0"
+                aria-label="Scratch to reveal the engagement date. Press Enter to reveal."
+              ></canvas>
+            </div>
+          </div>
+
+          <p id="scratchNote" class="scratch-note reveal">
+            Use your finger or cursor to uncover the moment.
+          </p>
+
+          <div class="cta-row">
+            <button id="saveDateBtn" class="calendar-cta" type="button" data-cal-icon hidden>
+              Add to Calendar
+            </button>
+          </div>
+        </div>
+      </section>
+
+
+      <div class="floral-divider" aria-hidden="true">
+        <img src="assets/images/floral-divider-v2.webp" alt="" />
+      </div>
+
+      
+      <section class="amber-editorial-section section-pad" aria-label="The atmosphere">
+        <div class="section-shell">
+          <header class="section-heading">
+            <span class="eyebrow">The atmosphere</span>
+            <h2>An evening in bloom</h2>
+            <span class="ornament" aria-hidden="true"><i></i></span>
+          </header>
+          <div class="amber-editorial-track" id="amberEditorialTrack" tabindex="0" role="region" aria-label="Engagement details. Swipe or use the arrow keys to explore.">
+            <figure class="amber-editorial-slide">
+              <img src="media/gallery/01-v2.webp" alt="Ivory roses and mogra framing a candlelit sandstone courtyard stage" loading="lazy" />
+              <figcaption><span>01 / The setting</span>Where the evening begins</figcaption>
+            </figure>
+            <figure class="amber-editorial-slide">
+              <img src="media/gallery/02-v2.webp" alt="Fine mehndi, heirloom kundan ring and mogra blossoms in warm candlelight" loading="lazy" />
+              <figcaption><span>02 / The details</span>Every little detail, held dear</figcaption>
+            </figure>
+            <figure class="amber-editorial-slide">
+              <img src="media/gallery/03-v2.webp" alt="An elegant candlelit courtyard dinner with ivory flowers, brass thalis and peach linens" loading="lazy" />
+              <figcaption><span>03 / Together</span>A table filled with love</figcaption>
+            </figure>
+          </div>
+          <div class="amber-editorial-dots" aria-label="Choose a celebration detail">
+            <button type="button" data-editorial-slide="0" aria-label="View the setting" aria-pressed="true"></button>
+            <button type="button" data-editorial-slide="1" aria-label="View the details" aria-pressed="false"></button>
+            <button type="button" data-editorial-slide="2" aria-label="View the dinner" aria-pressed="false"></button>
+          </div>
+        </div>
+      </section>
+
+      <div class="floral-divider" aria-hidden="true">
+        <img src="assets/images/floral-divider-v2.webp" alt="" />
+      </div>
+
+      <section class="countdown-section section-pad">
+        <div class="section-shell countdown-shell">
+          <header class="section-heading reveal">
+            <span class="eyebrow">Until the celebration</span>
+            <h2>Counting every moment</h2>
+            <span class="ornament" aria-hidden="true"><i></i></span>
+          </header>
+
+          <div class="countdown reveal" aria-label="Engagement countdown">
+            <div><strong id="countdownDays">00</strong><span>days</span></div>
+            <div><strong id="countdownHours">00</strong><span>hours</span></div>
+            <div><strong id="countdownMinutes">00</strong><span>minutes</span></div>
+            <div><strong id="countdownSeconds">00</strong><span>seconds</span></div>
+          </div>
+
+        </div>
+      </section>
+
+      <div class="floral-divider" aria-hidden="true">
+        <img src="assets/images/floral-divider-v2.webp" alt="" />
+      </div>
+
+      
+      <section class="program-section section-pad">
+        <div class="section-shell program-shell">
+          <header class="section-heading reveal">
+            <span class="eyebrow">The celebration</span>
+            <h2>Our Engagement Evening</h2>
+            <span class="ornament" aria-hidden="true"><i></i></span>
+          </header>
+
+          <div id="programTimeline" class="timeline reveal"></div>
+        </div>
+      </section>
+
+      <div class="floral-divider" aria-hidden="true">
+        <img src="assets/images/floral-divider-v2.webp" alt="" />
+      </div>
+
+      
+      <section class="venue-section section-pad">
+        <div class="section-shell">
+          <div class="venue-card reveal">
+            <span class="eyebrow">The venue</span>
+
+            <div class="venue-divider" aria-hidden="true">
+              <span>✦</span>
+            </div>
+
+            <h2 data-bind="venue.name"></h2>
+
+            <p data-bind="venue.address"></p>
+
+            <a
+              id="mapLink"
+              class="venue-map-button"
+              target="_blank"
+              rel="noreferrer"
+            >
+              View on Google Maps
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <div class="floral-divider" aria-hidden="true">
+        <img src="assets/images/floral-divider-v2.webp" alt="" />
+      </div>
+
+      
+      <section class="dress-section section-pad">
+        <div class="section-shell dress-shell">
+          <div class="dress-copy reveal">
+            <span class="eyebrow">Dress code</span>
+            <h2 data-bind="dressCode.title"></h2>
+            <p data-bind="dressCode.description"></p>
+          </div>
+
+          <div id="dressPalette" class="palette reveal" aria-label="Suggested colour palette"></div>
+        </div>
+      </section>
+
+      <div class="floral-divider" aria-hidden="true">
+        <img src="assets/images/floral-divider-v2.webp" alt="" />
+      </div>
+
+      
+      <section class="events-section section-pad">
+        <div class="section-shell">
+          <header class="section-heading reveal">
+            <span class="eyebrow">Save the evening</span>
+            <h2>The Engagement Ceremony</h2>
+            <span class="ornament" aria-hidden="true"><i></i></span>
+          </header>
+
+          <div id="preWeddingEvents" class="event-list reveal"></div>
+
+          <div class="cta-row reveal">
+            <button id="addAllCal" class="calendar-cta" type="button" data-cal-icon>
+              Add Engagement to Calendar
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <div class="floral-divider" aria-hidden="true">
+        <img src="assets/images/floral-divider-v2.webp" alt="" />
+      </div>
+
+      
+      <section class="gifts-section section-pad">
+        <div class="gift-bloom" aria-hidden="true"><i></i><i></i><i></i></div>
+
+        <div class="gift-copy reveal">
+          <span class="eyebrow">With all our hearts</span>
+          <h2>Your presence is our present</h2>
+          <p><span data-bind="copy.gifts"></span></p>
+        </div>
+      </section>
+
+      <div class="floral-divider" aria-hidden="true">
+        <img src="assets/images/floral-divider-v2.webp" alt="" />
+      </div>
+
+      
+      <section class="rsvp-section section-pad">
+        <div class="section-shell rsvp-shell">
+          <header class="section-heading reveal">
+            <span class="eyebrow">Your response</span>
+            <h2>Kindly RSVP</h2>
+            <span class="ornament" aria-hidden="true"><i></i></span>
+          </header>
+
+          <form id="rsvpForm" class="rsvp-form reveal" novalidate>
+            <label>
+              <span>Name</span>
+              <input id="rsvpName" type="text" required autocomplete="name" />
+            </label>
+
+            <label>
+              <span>Email</span>
+              <input id="rsvpEmail" type="email" autocomplete="email" />
+            </label>
+
+            <label>
+              <span>Attendance</span>
+              <select id="rsvpAttendance" required></select>
+            </label>
+
+            <label>
+              <span>Number of guests</span>
+              <select id="rsvpGuests"></select>
+            </label>
+
+            <label class="form-wide">
+              <span>Message</span>
+              <textarea id="rsvpNote" rows="3"></textarea>
+            </label>
+
+            <div class="form-footer form-wide">
+              <div>
+                <p data-bind="rsvp.deadline"></p>
+                <small data-bind="rsvp.contact"></small>
+              </div>
+              <button type="submit" class="primary-button">Send RSVP</button>
+            </div>
+          </form>
+
+          <div id="rsvpSuccess" class="rsvp-success reveal" hidden>
+            <span class="eyebrow">Thank you!</span>
+            <h3>Your response has been received</h3>
+            <p>We look forward to celebrating with you. Thank you!</p>
+            <button id="editRsvp" class="text-button" type="button">
+              Edit your response
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <div class="floral-divider" aria-hidden="true">
+        <img src="assets/images/floral-divider-v2.webp" alt="" />
+      </div>
+
+      
+      <footer class="closing-section">
+        <div class="closing-arch reveal">
+          <span class="ornament light" aria-hidden="true"><i></i></span>
+
+          <p class="bismillah closing-quote" data-bind="copy.dua"></p>
+          <p class="dua-translation" data-bind="copy.duaTranslation"></p>
+
+          <h2 data-bind="copy.closing"></h2>
+          <div id="closingNames" class="closing-names"></div>
+          <small id="closingDetails"></small>
+          <p class="song-credit" id="songCredit" hidden></p>
+        </div>
+      </footer>
+      <div id="ytMusicMount" class="yt-music-mount" aria-hidden="true"></div>
+    </main>
+  <script>
+/* Ceremony icon: two interlocking rings (fills icon slots the built-in set leaves empty) */
+(function(){var svg='<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="19" cy="29" r="10"/><circle cx="29" cy="29" r="10"/><path d="M29 15.5l-3-3.5 3-3 3 3z"/></svg>';
+function fill(){document.querySelectorAll('#preWeddingEvents article').forEach(function(a){if(a.querySelector('.event-icon'))return;var h=a.querySelector('h3');if(!h)return;var s=document.createElement('span');s.className='event-icon';s.setAttribute('aria-hidden','true');s.innerHTML=svg;a.insertBefore(s,h);});}
+new MutationObserver(fill).observe(document.documentElement,{childList:true,subtree:true});document.addEventListener('DOMContentLoaded',fill);})();
+</script>
+  <footer class="collection-signature collection-signature--wide" aria-label="Sunehri invitation design" style="--signature-ink:#61452f;--signature-paper:#f5e9da">
+    <span class="collection-signature__rule" aria-hidden="true"></span>
+    <span class="collection-signature__name">Sunehri</span>
+    <span class="collection-signature__line">Candlelit celebrations</span>
+  </footer>
+</body>
+</html>

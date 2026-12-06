@@ -1,0 +1,188 @@
+/* Engagement-specific refinements preserving the Sunehri aesthetic */
+
+.couple-prefix {
+  display: block;
+  font-family: var(--font-body);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: #e8c896;
+  margin-bottom: 6px;
+}
+
+.couple-names p.couple-credentials {
+  font-family: var(--font-display);
+  font-size: 0.92rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #f3e2b3;
+  opacity: 0.95;
+  margin: 8px 0 10px;
+}
+
+@media (max-width: 600px) {
+  #brideName,
+  #groomName {
+    white-space: normal;
+  }
+}
+
+/* Quieter hairline transition before Families to maintain visual rhythm */
+.floral-divider:has(+ .families-section) img {
+  display: none;
+}
+
+.floral-divider:has(+ .families-section)::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  width: 8rem;
+  height: 1px;
+  transform: translateX(-50%);
+  background: linear-gradient(90deg, transparent, rgba(160, 116, 58, 0.35), transparent);
+}
+
+.floral-divider + .families-section {
+  padding-top: 5.5rem;
+}
+
+@media (min-width: 700px) {
+  .floral-divider + .families-section {
+    padding-top: 7.5rem;
+  }
+}
+
+/* Families Section */
+.families-section {
+  background: radial-gradient(ellipse at top, #fff9ee, #f4e7d5);
+}
+
+.families-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+@media (min-width: 760px) {
+  .families-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+  }
+}
+
+.family-card {
+  position: relative;
+  padding: 40px 28px;
+  text-align: center;
+  color: #5a4035;
+  background: linear-gradient(145deg, #efe8dc, #eae2d5, #e5dccd);
+  background-image: radial-gradient(ellipse at 50% 0, rgba(255, 255, 255, 0.36), transparent 70%);
+  border: 1px solid #cdaf78;
+  border-radius: 3px;
+  box-shadow: 0 8px 30px rgba(94, 64, 38, 0.06);
+  overflow: hidden;
+}
+
+.family-card::before {
+  content: '';
+  position: absolute;
+  inset: 8px;
+  pointer-events: none;
+  border: 1px solid rgba(205, 175, 120, 0.32);
+}
+
+.family-card > * {
+  position: relative;
+  z-index: 1;
+}
+
+.family-card h3 {
+  margin: 0 0 6px;
+  font-family: var(--font-script);
+  font-size: clamp(2.1rem, 5vw, 2.75rem);
+  font-weight: 400;
+  line-height: 1.05;
+  color: #5a4035;
+}
+
+.family-subheading {
+  display: block;
+  margin-bottom: 24px;
+  font-family: var(--font-body);
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #91643d;
+}
+
+.family-groups {
+  display: grid;
+  gap: 18px;
+}
+
+.family-group-label {
+  display: block;
+  margin-bottom: 4px;
+  font-family: var(--font-body);
+  font-size: 0.64rem;
+  font-weight: 650;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #91643d;
+}
+
+.family-group-names {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.16rem;
+  line-height: 1.6;
+  color: #5a4035;
+}
+
+.family-group-names span {
+  display: block;
+}
+
+/* Center single Engagement event card cleanly on desktop */
+@media (min-width: 700px) {
+  .event-list:has(> article:only-child) {
+    grid-template-columns: minmax(0, 440px);
+    justify-content: center;
+  }
+}
+
+/* Closing song link */
+.song-credit {
+  margin: 18px 0 0;
+  font-family: var(--font-display);
+  font-size: 0.92rem;
+  font-style: italic;
+  color: #805634;
+}
+
+.song-credit a {
+  text-decoration: none;
+  border-bottom: 1px dashed rgba(145, 100, 61, 0.45);
+  padding-bottom: 1px;
+}
+
+.song-credit a:hover,
+.song-credit a:focus-visible {
+  border-bottom-style: solid;
+}
+
+/* Off-screen mount for YouTube IFrame music player */
+.yt-music-mount {
+  position: fixed;
+  width: 1px;
+  height: 1px;
+  left: -9999px;
+  top: 0;
+  opacity: 0;
+  pointer-events: none;
+}
