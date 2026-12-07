@@ -1,31 +1,90 @@
 /* Engagement-specific refinements preserving the Sunehri aesthetic */
 
-.couple-prefix {
-  display: block;
-  font-family: var(--font-body);
-  font-size: 0.68rem;
-  font-weight: 600;
-  letter-spacing: 0.24em;
-  text-transform: uppercase;
-  color: #e8c896;
-  margin-bottom: 6px;
+/* Keep "Dr." and full name on the same line across mobile and desktop */
+#brideName,
+#groomName {
+  font-size: clamp(1.85rem, 6.8vw, 2.9rem);
+  line-height: 1.05;
+  white-space: nowrap;
+}
+
+#brideName span,
+#groomName span {
+  display: inline;
+  font-size: 1em;
+  margin-left: 0.22em;
+}
+
+@media (min-width: 700px) {
+  #brideName,
+  #groomName {
+    font-size: clamp(2.1rem, 3.6vw, 3.05rem);
+  }
 }
 
 .couple-names p.couple-credentials {
   font-family: var(--font-display);
-  font-size: 0.92rem;
+  font-size: 0.96rem;
   font-weight: 500;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
   color: #f3e2b3;
   opacity: 0.95;
-  margin: 8px 0 10px;
+  margin: 6px 0 10px;
 }
 
-@media (max-width: 600px) {
-  #brideName,
-  #groomName {
-    white-space: normal;
+/* Highlighted Scroll cue with downward arrow on the first hero screen */
+.scroll-cue.scroll-cue--highlighted {
+  margin: 34px auto 0;
+  padding: 10px 22px 9px;
+  gap: 5px;
+  border-radius: 999px;
+  background: rgba(53, 31, 18, 0.56);
+  border: 1px solid rgba(243, 226, 179, 0.65);
+  box-shadow: 0 6px 24px rgba(24, 12, 6, 0.42), 0 0 18px rgba(243, 226, 179, 0.18);
+  backdrop-filter: blur(6px);
+  color: #f8e8c2;
+  transition: transform 0.25s ease, background 0.25s ease, border-color 0.25s ease;
+}
+
+.scroll-cue.scroll-cue--highlighted:hover,
+.scroll-cue.scroll-cue--highlighted:focus-visible {
+  background: rgba(53, 31, 18, 0.78);
+  border-color: #f3e2b3;
+  transform: translateY(2px);
+}
+
+.scroll-cue.scroll-cue--highlighted span {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.24em;
+  color: #f8e8c2;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.45);
+}
+
+.scroll-cue__arrow {
+  display: block;
+  width: 18px;
+  height: 18px;
+  color: #f3e2b3;
+  animation: scroll-arrow-bounce 1.8s ease-in-out infinite;
+}
+
+@keyframes scroll-arrow-bounce {
+  0%,
+  100% {
+    transform: translateY(0);
+    opacity: 0.9;
+  }
+  50% {
+    transform: translateY(4px);
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scroll-cue__arrow {
+    animation: none;
   }
 }
 
@@ -179,10 +238,10 @@
 /* Off-screen mount for YouTube IFrame music player */
 .yt-music-mount {
   position: fixed;
-  width: 1px;
-  height: 1px;
+  width: 200px;
+  height: 200px;
   left: -9999px;
   top: 0;
-  opacity: 0;
+  opacity: 0.001;
   pointer-events: none;
 }

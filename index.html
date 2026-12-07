@@ -10,7 +10,7 @@
       content="Together with their families, Dr. Shivangi Singhal and Dr. Mudit Agarwal warmly invite you to their Engagement Ceremony on Monday, December 14, 2026 from 5:00 PM onwards."
     />
 
-    <meta property="og:title" content="Dr. Shivangi &amp; Dr. Mudit — Engagement Invitation" />
+    <meta property="og:title" content="Dr. Shivangi Singhal &amp; Dr. Mudit Agarwal — Engagement Invitation" />
     <meta
       property="og:description"
       content="Together with their families, Dr. Shivangi Singhal and Dr. Mudit Agarwal warmly invite you to their Engagement Ceremony on Monday, December 14, 2026 from 5:00 PM onwards."
@@ -26,13 +26,13 @@
     <link rel="stylesheet" href="assets/css/v3-motion.css?v=3.3" />
     <link rel="stylesheet" href="assets/css/v4-polish.css?v=4.2" />
     <link rel="stylesheet" href="assets/css/v5-playback.css?v=5" />
-    <link rel="stylesheet" href="assets/css/engagement.css?v=1" />
+    <link rel="stylesheet" href="assets/css/engagement.css?v=2" />
 
     
-    <script src="assets/js/config.js?v=engagement-1" defer></script>
+    <script src="assets/js/config.js?v=engagement-2" defer></script>
     <script src="assets/js/app.js" defer></script>
     <script src="assets/js/v3-motion.js?v=3" defer></script>
-    <script src="assets/js/engagement.js?v=1" defer></script>
+    <script src="assets/js/engagement.js?v=2" defer></script>
     <script src="assets/js/v5-playback.js?v=5.2" defer></script>
     <script src="assets/js/v4-gallery.js?v=4.1" defer></script>
   <style>/* former Arabic text slots now hold English */.bismillah,.dua,.rs-dua,.rs-arabic,[lang="ar"],[dir="rtl"]{direction:ltr!important;unicode-bidi:normal!important}</style>
@@ -84,7 +84,6 @@
 
           <div class="couple-names">
             <div>
-              <span class="couple-prefix" data-bind="couple.bride.title"></span>
               <h1 id="brideName"></h1>
               <p class="couple-credentials" data-bind="couple.bride.credentials"></p>
               <p data-bind="couple.bride.relation"></p>
@@ -94,7 +93,6 @@
             <span class="name-ampersand">&amp;</span>
 
             <div>
-              <span class="couple-prefix" data-bind="couple.groom.title"></span>
               <h1 id="groomName"></h1>
               <p class="couple-credentials" data-bind="couple.groom.credentials"></p>
               <p data-bind="couple.groom.relation"></p>
@@ -105,9 +103,21 @@
           <p class="hero-invitation" data-bind="copy.invitation"></p>
           <p class="hero-closing" data-bind="copy.heroClosing"></p>
 
-          <a class="scroll-cue" href="#welcome">
+          <a class="scroll-cue scroll-cue--highlighted" href="#welcome">
             <span>Scroll</span>
-            <i aria-hidden="true"></i>
+            <svg
+              class="scroll-cue__arrow"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <line x1="12" y1="4" x2="12" y2="19"></line>
+              <polyline points="6 13 12 19 18 13"></polyline>
+            </svg>
           </a>
         </div>
       </section>
@@ -407,7 +417,7 @@
           <div id="rsvpSuccess" class="rsvp-success reveal" hidden>
             <span class="eyebrow">Thank you!</span>
             <h3>Your response has been received</h3>
-            <p>We look forward to celebrating with you. Thank you!</p>
+            <p>We look forward to celebrating Dr. Shivangi &amp; Dr. Mudit's engagement with you. Thank you!</p>
             <button id="editRsvp" class="text-button" type="button">
               Edit your response
             </button>

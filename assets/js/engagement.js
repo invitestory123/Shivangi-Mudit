@@ -84,14 +84,12 @@
 
     let player = null;
     let playerReady = false;
-    let ytFailed = false;
     let wantPlay = false;
     let isPlaying = false;
-    let fallbackTimer = null;
 
-    // Defer placeholder <audio> so only the requested YouTube track plays; restore if YouTube fails
-    const fallbackSrc = audio ? audio.getAttribute('src') || audio.src : '';
-    if (audio && fallbackSrc) {
+    // Ensure no placeholder <audio> plays before, during, or after the YouTube song
+    if (audio) {
+      audio.pause();
       audio.removeAttribute('src');
       audio.load();
     }
@@ -103,41 +101,19 @@
       if (label) label.textContent = isPlaying ? 'Playing' : 'Music';
     };
 
-    const fallbackToAudio = () => {
-      if (ytFailed) return;
-      ytFailed = true;
-      clearTimeout(fallbackTimer);
-      if (audio && fallbackSrc) {
-        audio.src = fallbackSrc;
-        audio.muted = false;
-        if (wantPlay) {
-          const p = audio.play();
-          if (p && typeof p.catch === 'function') p.catch(() => {});
-        }
-      }
-    };
-
     const startYouTube = () => {
       wantPlay = true;
-      if (!playerReady || !player || ytFailed) {
-        clearTimeout(fallbackTimer);
-        fallbackTimer = setTimeout(() => {
-          if (!playerReady && !ytFailed) fallbackToAudio();
-        }, 6000);
-        return;
-      }
+      if (!playerReady || !player) return;
       try {
         player.unMute();
         player.setVolume(65);
         player.playVideo();
-      } catch (_) {
-        fallbackToAudio();
-      }
+      } catch (_) {}
     };
 
     const pauseYouTube = () => {
       wantPlay = false;
-      if (playerReady && player && !ytFailed) {
+      if (playerReady && player) {
         try {
           player.pauseVideo();
         } catch (_) {}
@@ -146,11 +122,10 @@
       syncUI();
     };
 
-    // Intercept #musicToggle before v5-playback.js capture handler when YouTube is active
+    // Own #musicToggle so placeholder audio / v5-playback never starts a second audio track
     button.addEventListener(
       'click',
       (event) => {
-        if (ytFailed) return;
         event.preventDefault();
         event.stopImmediatePropagation();
         if (isPlaying) {
@@ -163,9 +138,7 @@
     );
 
     if (hero) {
-      const onHeroOpen = () => {
-        if (!ytFailed) startYouTube();
-      };
+      const onHeroOpen = () => startYouTube();
       hero.addEventListener('click', onHeroOpen);
       hero.addEventListener('keydown', (event) => {
         if (event.key === 'Enter' || event.key === ' ') onHeroOpen();
@@ -179,8 +152,8 @@
       mount.appendChild(target);
 
       player = new window.YT.Player('ytMusicFrame', {
-        height: '1',
-        width: '1',
+        height: '200',
+        width: '200',
         videoId: yt.videoId,
         playerVars: {
           autoplay: 0,
@@ -196,14 +169,12 @@
         events: {
           onReady: () => {
             playerReady = true;
-            clearTimeout(fallbackTimer);
             if (wantPlay) startYouTube();
           },
           onStateChange: (event) => {
             if (!window.YT || !window.YT.PlayerState) return;
             if (event.data === window.YT.PlayerState.PLAYING) {
               isPlaying = true;
-              clearTimeout(fallbackTimer);
               syncUI();
             } else if (
               event.data === window.YT.PlayerState.PAUSED ||
@@ -212,9 +183,6 @@
               isPlaying = false;
               syncUI();
             }
-          },
-          onError: () => {
-            fallbackToAudio();
           },
         },
       });
@@ -232,7 +200,6 @@
       const tag = document.createElement('script');
       tag.src = 'https://www.youtube.com/iframe_api';
       tag.async = true;
-      tag.onerror = fallbackToAudio;
       document.head.appendChild(tag);
     }
   }

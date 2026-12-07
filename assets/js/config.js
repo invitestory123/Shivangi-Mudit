@@ -7,16 +7,14 @@ window.INVITATION_CONFIG = {
     "brideInitial": "S",
     "groomInitial": "M",
     "bride": {
-      "name": "Shivangi Singhal",
-      "title": "Dr.",
-      "credentials": "MBBS, MS & DNB",
+      "name": "Dr.\u00A0Shivangi Singhal",
+      "credentials": "(MBBS, MS & DNB)",
       "relation": "Daughter of",
       "parents": "Mr. Harish Singhal & Mrs. Kavita Singhal"
     },
     "groom": {
-      "name": "Mudit Agarwal",
-      "title": "Dr.",
-      "credentials": "MBBS, MD",
+      "name": "Dr.\u00A0Mudit Agarwal",
+      "credentials": "(MBBS, MD)",
       "relation": "Son of",
       "parents": "Mr. Dev Kumar Agarwal & Mrs. Shail Garg"
     }
@@ -98,7 +96,7 @@ window.INVITATION_CONFIG = {
     "invitation": "at the Engagement & Ring Ceremony",
     "heroClosing": "Monday, December 14, 2026 · 5:00 PM Onwards",
     "welcomeTitle": "A Beautiful Beginning",
-    "welcomeBody": "With the blessings of our elders and hearts full of gratitude, we warmly invite you to join us as we celebrate the engagement of Dr. Shivangi and Dr. Mudit. Your gracious presence and warm wishes will make our celebration truly complete.",
+    "welcomeBody": "With the blessings of our elders and hearts full of gratitude, we warmly invite you to join us as we celebrate the engagement of Dr. Shivangi Singhal and Dr. Mudit Agarwal. Your gracious presence and warm wishes will make our celebration truly complete.",
     "gifts": "Your blessings, love, and warm presence are the greatest gifts we could ever ask for.",
     "closing": "We can't wait to celebrate with you.",
     "dua": "Two hearts, one beautiful promise.",
@@ -115,7 +113,7 @@ window.INVITATION_CONFIG = {
   "media": {
     "introVideo": "./assets/video/opening-v3.mp4",
     "introPoster": "./assets/images/opening-poster-v3.webp",
-    "music": "./media/music-placeholder.mp3",
+    "music": "",
     "youtubeMusic": {
       "videoId": "ciTiNHqMAMk",
       "url": "https://youtu.be/ciTiNHqMAMk?si=bUSOU7xnOzOLUBZA",
