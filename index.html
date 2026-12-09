@@ -4,16 +4,16 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>Dr. Shivangi &amp; Dr. Mudit — Engagement Invitation · Sunehri</title>
+    <title>Dr. Mudit &amp; Dr. Shivangi — Engagement Invitation · Sunehri</title>
     <meta
       name="description"
-      content="Together with their families, Dr. Shivangi Singhal and Dr. Mudit Agarwal warmly invite you to their Engagement Ceremony on Monday, December 14, 2026 from 5:00 PM onwards."
+      content="Together with their families, Dr. Mudit Agarwal and Dr. Shivangi Singhal warmly invite you to their Engagement Ceremony on Monday, December 14, 2026 from 5:00 PM onwards."
     />
 
-    <meta property="og:title" content="Dr. Shivangi Singhal &amp; Dr. Mudit Agarwal — Engagement Invitation" />
+    <meta property="og:title" content="Dr. Mudit Agarwal &amp; Dr. Shivangi Singhal — Engagement Invitation" />
     <meta
       property="og:description"
-      content="Together with their families, Dr. Shivangi Singhal and Dr. Mudit Agarwal warmly invite you to their Engagement Ceremony on Monday, December 14, 2026 from 5:00 PM onwards."
+      content="Together with their families, Dr. Mudit Agarwal and Dr. Shivangi Singhal warmly invite you to their Engagement Ceremony on Monday, December 14, 2026 from 5:00 PM onwards."
     />
     <meta property="og:type" content="website" />
 
@@ -26,13 +26,13 @@
     <link rel="stylesheet" href="assets/css/v3-motion.css?v=3.3" />
     <link rel="stylesheet" href="assets/css/v4-polish.css?v=4.2" />
     <link rel="stylesheet" href="assets/css/v5-playback.css?v=5" />
-    <link rel="stylesheet" href="assets/css/engagement.css?v=2" />
+    <link rel="stylesheet" href="assets/css/engagement.css?v=3" />
 
     
-    <script src="assets/js/config.js?v=engagement-2" defer></script>
+    <script src="assets/js/config.js?v=engagement-3" defer></script>
     <script src="assets/js/app.js" defer></script>
     <script src="assets/js/v3-motion.js?v=3" defer></script>
-    <script src="assets/js/engagement.js?v=2" defer></script>
+    <script src="assets/js/engagement.js?v=3" defer></script>
     <script src="assets/js/v5-playback.js?v=5.2" defer></script>
     <script src="assets/js/v4-gallery.js?v=4.1" defer></script>
   <style>/* former Arabic text slots now hold English */.bismillah,.dua,.rs-dua,.rs-arabic,[lang="ar"],[dir="rtl"]{direction:ltr!important;unicode-bidi:normal!important}</style>
@@ -79,24 +79,25 @@
 
         <div class="hero-content">
 
+          <p class="hero-auspicious" lang="hi" data-bind="copy.ganeshVandana"></p>
           <div class="hero-divider"><span>✦</span></div>
           <p class="hero-welcome" data-bind="copy.welcomeLine"></p>
 
           <div class="couple-names">
             <div>
-              <h1 id="brideName"></h1>
-              <p class="couple-credentials" data-bind="couple.bride.credentials"></p>
-              <p data-bind="couple.bride.relation"></p>
-              <small data-bind="couple.bride.parents"></small>
+              <h1 id="groomName"></h1>
+              <p class="couple-credentials" data-bind="couple.groom.credentials"></p>
+              <p data-bind="couple.groom.relation"></p>
+              <small data-bind="couple.groom.parents"></small>
             </div>
 
             <span class="name-ampersand">&amp;</span>
 
             <div>
-              <h1 id="groomName"></h1>
-              <p class="couple-credentials" data-bind="couple.groom.credentials"></p>
-              <p data-bind="couple.groom.relation"></p>
-              <small data-bind="couple.groom.parents"></small>
+              <h1 id="brideName"></h1>
+              <p class="couple-credentials" data-bind="couple.bride.credentials"></p>
+              <p data-bind="couple.bride.relation"></p>
+              <small data-bind="couple.bride.parents"></small>
             </div>
           </div>
 
@@ -141,11 +142,11 @@
         <img src="assets/images/floral-divider-v2.webp" alt="" />
       </div>
 
-      <section id="families" class="families-section section-pad" aria-label="Our families">
+      <section id="families" class="families-section section-pad" aria-label="Groom's family">
         <div class="section-shell">
           <header class="section-heading reveal">
             <span class="eyebrow">With love &amp; blessings</span>
-            <h2>Our Families</h2>
+            <h2>Our Family</h2>
             <span class="ornament" aria-hidden="true"><i></i></span>
           </header>
 
@@ -261,23 +262,6 @@
             <div><strong id="countdownSeconds">00</strong><span>seconds</span></div>
           </div>
 
-        </div>
-      </section>
-
-      <div class="floral-divider" aria-hidden="true">
-        <img src="assets/images/floral-divider-v2.webp" alt="" />
-      </div>
-
-      
-      <section class="program-section section-pad">
-        <div class="section-shell program-shell">
-          <header class="section-heading reveal">
-            <span class="eyebrow">The celebration</span>
-            <h2>Our Engagement Evening</h2>
-            <span class="ornament" aria-hidden="true"><i></i></span>
-          </header>
-
-          <div id="programTimeline" class="timeline reveal"></div>
         </div>
       </section>
 
@@ -417,7 +401,7 @@
           <div id="rsvpSuccess" class="rsvp-success reveal" hidden>
             <span class="eyebrow">Thank you!</span>
             <h3>Your response has been received</h3>
-            <p>We look forward to celebrating Dr. Shivangi &amp; Dr. Mudit's engagement with you. Thank you!</p>
+            <p>We look forward to celebrating Dr. Mudit &amp; Dr. Shivangi's engagement with you. Thank you!</p>
             <button id="editRsvp" class="text-button" type="button">
               Edit your response
             </button>

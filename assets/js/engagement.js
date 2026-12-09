@@ -2,13 +2,33 @@
 (() => {
   const cfg = window.INVITATION_CONFIG || {};
 
+  function renderCoupleOrder() {
+    const groomFirst = cfg.couple && cfg.couple.groom && cfg.couple.groom.name
+      ? cfg.couple.groom.name.split(' ')[0]
+      : 'Dr.\u00A0Mudit';
+    const brideFirst = cfg.couple && cfg.couple.bride && cfg.couple.bride.name
+      ? cfg.couple.bride.name.split(' ')[0]
+      : 'Dr.\u00A0Shivangi';
+
+    ['#welcomeSignature', '#closingNames'].forEach((selector) => {
+      const el = document.querySelector(selector);
+      if (!el) return;
+      el.textContent = '';
+      el.appendChild(document.createTextNode(`${groomFirst} `));
+      const amp = document.createElement('span');
+      amp.textContent = '&';
+      el.appendChild(amp);
+      el.appendChild(document.createTextNode(` ${brideFirst}`));
+    });
+  }
+
   function renderFamilies() {
     const grid = document.querySelector('#familiesGrid');
     const families = cfg.families;
     if (!grid || !families) return;
 
     grid.textContent = '';
-    const sides = [families.bride, families.groom].filter(Boolean);
+    const sides = [families.groom].filter(Boolean);
 
     sides.forEach((side) => {
       const card = document.createElement('article');
@@ -205,6 +225,7 @@
   }
 
   function init() {
+    renderCoupleOrder();
     renderFamilies();
     renderSongCredit();
     setupYouTubeMusic();

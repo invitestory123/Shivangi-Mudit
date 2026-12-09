@@ -1,7 +1,7 @@
 window.INVITATION_CONFIG = {
   "site": {
-    "title": "Dr. Shivangi & Dr. Mudit — Engagement Invitation · Sunehri",
-    "description": "Together with their families, Dr. Shivangi Singhal and Dr. Mudit Agarwal warmly invite you to their Engagement Ceremony on Monday, December 14, 2026 from 5:00 PM onwards."
+    "title": "Dr. Mudit & Dr. Shivangi — Engagement Invitation · Sunehri",
+    "description": "Together with their families, Dr. Mudit Agarwal and Dr. Shivangi Singhal warmly invite you to their Engagement Ceremony on Monday, December 14, 2026 from 5:00 PM onwards."
   },
   "couple": {
     "brideInitial": "S",
@@ -20,46 +20,6 @@ window.INVITATION_CONFIG = {
     }
   },
   "families": {
-    "bride": {
-      "heading": "Bride’s Family",
-      "subheading": "Singhal Family",
-      "groups": [
-        {
-          "label": "Grandparents",
-          "names": [
-            "Late Shri Kalicharan Singhal",
-            "Smt. Asha Singhal"
-          ]
-        },
-        {
-          "label": "Parents",
-          "names": [
-            "Mr. Harish Singhal",
-            "Mrs. Kavita Singhal"
-          ]
-        },
-        {
-          "label": "Uncle & Aunty",
-          "names": [
-            "Dr. Kamal Singhal",
-            "Dr. Shikha Singhal"
-          ]
-        },
-        {
-          "label": "Brother & Bhabhi",
-          "names": [
-            "Mr. Sagar Singhal",
-            "Dr. Barkha Singhal"
-          ]
-        },
-        {
-          "label": "With Warm Regards",
-          "names": [
-            "Mukul Singhal"
-          ]
-        }
-      ]
-    },
     "groom": {
       "heading": "Groom’s Family",
       "subheading": "Agarwal Family",
@@ -90,13 +50,14 @@ window.INVITATION_CONFIG = {
     }
   },
   "copy": {
+    "ganeshVandana": "श्री गणेशाय नमः",
     "bismillah": "",
     "bismillahTranslation": "",
     "welcomeLine": "Together with their families\nrequest the honour of your presence",
     "invitation": "at the Engagement & Ring Ceremony",
     "heroClosing": "Monday, December 14, 2026 · 5:00 PM Onwards",
     "welcomeTitle": "A Beautiful Beginning",
-    "welcomeBody": "With the blessings of our elders and hearts full of gratitude, we warmly invite you to join us as we celebrate the engagement of Dr. Shivangi Singhal and Dr. Mudit Agarwal. Your gracious presence and warm wishes will make our celebration truly complete.",
+    "welcomeBody": "With the blessings of our elders and hearts full of gratitude, we warmly invite you to join us as we celebrate the engagement of Dr. Mudit Agarwal and Dr. Shivangi Singhal. Your gracious presence and warm wishes will make our celebration truly complete.",
     "gifts": "Your blessings, love, and warm presence are the greatest gifts we could ever ask for.",
     "closing": "We can't wait to celebrate with you.",
     "dua": "Two hearts, one beautiful promise.",
@@ -137,28 +98,7 @@ window.INVITATION_CONFIG = {
       }
     ]
   },
-  "program": [
-    {
-      "time": "5:00 PM",
-      "title": "Guest Arrival & High Tea",
-      "note": "Warm welcomes, conversations & refreshments"
-    },
-    {
-      "time": "6:30 PM",
-      "title": "Ring Ceremony",
-      "note": "Exchange of rings & blessings from elders"
-    },
-    {
-      "time": "7:30 PM",
-      "title": "Celebrations & Photos",
-      "note": "Music, family greetings & photographs"
-    },
-    {
-      "time": "8:30 PM",
-      "title": "Festive Dinner",
-      "note": "A joyful feast shared with loved ones"
-    }
-  ],
+  "program": [],
   "venue": {
     "name": "Engagement Venue",
     "address": "Monday, December 14, 2026 · From 5:00 PM Evening — Tap below for exact directions on Google Maps",
@@ -199,7 +139,7 @@ window.INVITATION_CONFIG = {
   "rsvp": {
     "endpoint": "",
     "deadline": "Kindly respond at your earliest convenience",
-    "contact": "With warm regards from the Singhal & Agarwal families",
+    "contact": "With warm regards from the Agarwal & Singhal families",
     "fields": {
       "name": "Your full name",
       "email": "Email address",
@@ -214,7 +154,7 @@ window.INVITATION_CONFIG = {
         "4 guests",
         "5+ guests"
       ],
-      "note": "Wishes or a message for Dr. Shivangi & Dr. Mudit"
+      "note": "Wishes or a message for Dr. Mudit & Dr. Shivangi"
     }
   },
   "theme": {
